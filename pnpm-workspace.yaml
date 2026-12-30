@@ -5,7 +5,7 @@ packages:
 catalog:
   # Vite+ and its core release together, so their versions stay level. The core
   # stands in for Vite, so Vitest, VitePress, and the plugins run on it.
-  vite-plus: 1.5.1
+  vite-plus: 1.12.0
   vite: npm:@voidzero-dev/vite-plus-core@1.5.1
   # Vite+ pins its Vitest exactly, so the two Vitest packages move with it.
   "@vitest/browser-playwright": 5.1.0
